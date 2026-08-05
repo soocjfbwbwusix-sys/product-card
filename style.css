@@ -1,0 +1,300 @@
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   ОСНОВА СТРАНИЦЫ
+   ========================= */
+
+body {
+    margin: 0;
+    padding: 0;
+
+    background: #ffffff;
+
+    font-family: Arial, sans-serif;
+
+    color: #4d6175;
+}
+
+
+/* =========================
+   ЗАГОЛОВОК
+   ========================= */
+
+h1 {
+    text-align: center;
+
+    font-size: 52px;
+    font-weight: 300;
+
+    color: #4d6175;
+
+    margin-top: 35px;
+    margin-bottom: 80px;
+}
+
+
+/* =========================
+   ВЕРХНИЕ 3 КАРТОЧКИ
+   ========================= */
+
+.top-row {
+    width: 1110px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    gap: 45px;
+
+    justify-content: center;
+}
+
+
+/* =========================
+   НИЖНИЕ 2 КАРТОЧКИ
+   ========================= */
+
+.bottom-row {
+    width: 1110px;
+
+    margin: 70px auto 0;
+
+    display: flex;
+
+    gap: 45px;
+
+    justify-content: center;
+}
+
+
+/* =========================
+   САМА КАРТОЧКА
+   ========================= */
+
+.card {
+    width: 340px;
+    height: 573px;
+
+    flex-shrink: 0;
+
+    background: #f5f6f7;
+}
+
+
+/* =========================
+   БЕЛАЯ ОБЛАСТЬ ФОТО
+   ========================= */
+
+.photo {
+    width: 290px;
+    height: 245px;
+
+    margin: 0 auto 25px;
+
+    background: #ffffff;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Сама фотография */
+
+.photo img {
+    width: 290px;
+    height: 245px;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+
+/* =========================
+   ТЕКСТ ВНУТРИ КАРТОЧКИ
+   ========================= */
+
+.card-content {
+    width: 340px;
+
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+
+/* =========================
+   ДЛЯ НОРМАЛЬНОЙ КОЖИ
+   ========================= */
+
+.skin-type {
+    width: 171px;
+    height: 24px;
+
+    font-size: 12px;
+    line-height: 24px;
+
+    color: #a2a9ae;
+
+    text-transform: uppercase;
+
+    margin-bottom: 4px;
+}
+
+
+/* =========================
+   НАЗВАНИЕ ТОВАРА
+   ========================= */
+
+.card h2 {
+    width: 210px;
+    height: 27px;
+
+    margin: 0 0 8px 0;
+
+    font-size: 20px;
+    line-height: 27px;
+
+    font-weight: 700;
+
+    color: #3f5870;
+}
+
+
+/* =========================
+   ОПИСАНИЕ
+   ========================= */
+
+.description {
+    width: 291px;
+    min-height: 36px;
+
+    margin: 0 0 14px 0;
+
+    font-size: 13px;
+    line-height: 18px;
+
+    color: #8b959d;
+}
+
+
+/* =========================
+   СОСТАВ
+   ========================= */
+
+.composition {
+    width: 291px;
+
+    margin-top: 5px;
+    margin-bottom: 20px;
+
+    font-size: 13px;
+    line-height: 20px;
+
+    color: #8b959d;
+}
+
+
+.composition p {
+    margin: 0 0 2px 0;
+}
+
+
+.composition ul {
+    margin: 0;
+
+    padding-left: 16px;
+}
+
+
+.composition li {
+    margin: 0;
+}
+
+
+/* =========================
+   ЦЕНА
+   ========================= */
+
+.price {
+    width: 290px;
+    height: 24px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-top: 18px;
+}
+
+
+.price strong {
+    font-size: 20px;
+
+    font-weight: 700;
+
+    color: #3f5870;
+}
+
+
+.price span {
+    font-size: 18px;
+
+    font-weight: 400;
+
+    color: #667789;
+}
+
+
+/* =========================
+   АДАПТАЦИЯ
+   ========================= */
+
+@media (max-width: 1150px) {
+
+    .top-row,
+    .bottom-row {
+        width: 100%;
+
+        padding-left: 20px;
+        padding-right: 20px;
+
+        overflow-x: auto;
+
+        justify-content: flex-start;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 36px;
+
+        margin-top: 25px;
+        margin-bottom: 50px;
+    }
+
+    .top-row,
+    .bottom-row {
+        width: 100%;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        overflow-x: visible;
+    }
+
+    .bottom-row {
+        margin-top: 45px;
+    }
+
+}
